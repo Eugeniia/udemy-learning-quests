@@ -42,6 +42,10 @@ Udemy courses:
 28. [COMPLETE] [Generative AI for Beginners](https://hpcnow.udemy.com/course/generative-ai-for-beginners-b/learn/lecture/40811084#overview)
 29. [COMPLETE] [Executive Briefing: Artificial Intelligence (AI) + ChatGPT](https://hpcnow.udemy.com/course/executive-briefing-artificial-intelligence/learn/lecture/40269340#overview)
 30. [Agentic AI for Beginners: Build AI Agents with LangGraph](https://hpcnow.udemy.com/course/agentic-ai-for-beginners/learn/lecture/53633947#overview)
+31. [Go - The Complete Guide](https://hpcnow.udemy.com/course/go-the-complete-guide/learn/lecture/40814276#overview)
+32. [Go (Golang) Backend Masterclass: REST APIs & Microservices](https://hpcnow.udemy.com/course/learn-golang-like-google-engineers-do/learn/lecture/53693853#overview)
+33. [Go: The Complete Developer's Guide (Golang)](https://hpcnow.udemy.com/course/go-the-complete-developers-guide/learn/lecture/7830456#overview)
+34. [Go Bootcamp: Master Golang with 1000+ Exercises and Projects](https://hpcnow.udemy.com/course/learn-go-the-complete-bootcamp-course-golang/learn/lecture/14762174#overview)
 
 LinkedIn Learning courses:
 
